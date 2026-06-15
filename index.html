@@ -6,20 +6,29 @@
     <title>Document</title>
 </head>
 <body>
-    <img src = "1.png" width="" height=""/>
+    <img src = "3.png" id="myImage" width="" height=""/>
      <script>
+        let i=0;
 document.addEventListener("click", (event) => {
   const x = event.clientX;
   const y = event.clientY;
 
-   //console.log("Clicked inside the region",x,y);
+   console.log("Clicked inside the region",x,y);
 
   // Region: left=100, top=100, width=200, height=150
   //  if (x >= 399 && x <= 200 && y >= 28 && y <=34) 
-  if ((x >= 84 && x<= 160)&&(y>= 26 && y<= 102) ){
+  if ((x >= 275 && x<= 526)&&(y>= 192 && y<= 352) ){
     console.log("i am inside the region ",x,y);
-    alert("My name is andy..")
+  //  alert("My name is andy..")
+  if(i==0){
+   document.getElementById("myImage").src = "4.png";
+   i=1;
   }
+  else{
+     document.getElementById("myImage").src = "3.png";
+     i=0;
+  }
+}
 });
 </script>
     
