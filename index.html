@@ -9,7 +9,7 @@
     <img src = "3.png" id="myImage" width="" height=""/>
      <script>
         let i=0;
-document.addEventListener("click", (event) => {
+/*document.addEventListener("click", (event) => {
   const x = event.clientX;
   const y = event.clientY;
 
@@ -19,7 +19,10 @@ document.addEventListener("click", (event) => {
   //  if (x >= 399 && x <= 200 && y >= 28 && y <=34) 
   if ((x >= 275 && x<= 526)&&(y>= 192 && y<= 352) ){
     console.log("i am inside the region ",x,y);
-  //  alert("My name is andy..")
+  //  alert("My name is andy..")*/
+
+function myFunction(){
+    
   if(i==0){
    document.getElementById("myImage").src = "4.png";
    i=1;
@@ -29,7 +32,9 @@ document.addEventListener("click", (event) => {
      i=0;
   }
 }
-});
+setInterval(myFunction, 1000);
+//}
+//});
 </script>
     
 </body>
